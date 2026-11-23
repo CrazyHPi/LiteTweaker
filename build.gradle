@@ -58,6 +58,7 @@ version = project.mod_version
 archivesBaseName = 'LiteTweaker'
 
 minecraft {
+    clientJvmArgs.add('-Dmixin.debug=true')
     version = project.mcVersion
     mappings = project.mcpMappings
     runDir = "run"
