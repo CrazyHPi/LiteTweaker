@@ -6,7 +6,7 @@ import net.minecraft.client.renderer.BlockRendererDispatcher;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
-import xyz.crazyh.litetweaker.block.FakeBlocks;
+import xyz.crazyh.litetweaker.block.BlockFakeBarrier;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
 
 @Mixin(BlockRendererDispatcher.class)
@@ -20,7 +20,7 @@ public abstract class MixinBlockRenderDispatcher {
     )
     private IBlockState overrideStructureVoid(IBlockState state) {
         if (TweaksToggle.ALWAYS_RENDER_BARRIER_MODEL.getBooleanValue() && state.getBlock() instanceof BlockBarrier) {
-            return FakeBlocks.FAKE_BARRIER.getDefaultState();
+            return BlockFakeBarrier.FAKE_BARRIER.getDefaultState();
         }
         return state;
     }

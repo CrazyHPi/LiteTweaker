@@ -14,6 +14,8 @@ import net.minecraft.world.IBlockAccess;
 import javax.annotation.Nullable;
 
 public class BlockFakeSV extends Block {
+    public static Block FAKE_STRUCTURE_VOID;
+
     //no actual use, only to render vanilla structure void model
     public BlockFakeSV() {
         super(Material.STRUCTURE_VOID, MapColor.AIR);

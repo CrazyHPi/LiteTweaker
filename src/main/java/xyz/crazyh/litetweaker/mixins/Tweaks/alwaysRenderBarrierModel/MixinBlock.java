@@ -14,7 +14,12 @@ public abstract class MixinBlock {
             method = "registerBlocks",
             at = @At("HEAD")
     )
-    private static void regSV(CallbackInfo ci) {
-        BlockAccessor.invokeRegisterBlock(556, "fakebarrier", (new BlockFakeBarrier()).setTranslationKey("fakebarrier"));
+    private static void registerBarrier(CallbackInfo ci) {
+        BlockFakeBarrier fake = new BlockFakeBarrier();
+        fake.setTranslationKey("fakebarrier");
+        BlockAccessor.invokeRegisterBlock(556, "fakebarrier", fake);
+        if (BlockFakeBarrier.FAKE_BARRIER == null) {
+            BlockFakeBarrier.FAKE_BARRIER = fake;
+        }
     }
 }

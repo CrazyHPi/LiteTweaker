@@ -10,6 +10,8 @@ import net.minecraft.util.math.BlockPos;
 import net.minecraft.world.World;
 
 public class BlockFakeBarrier extends Block {
+    public static Block FAKE_BARRIER;
+
     //no actual use, only to render vanilla barrier model
     public BlockFakeBarrier() {
         super(Material.BARRIER, MapColor.AIR);
