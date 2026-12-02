@@ -70,6 +70,7 @@
     "Tweaks.tabPingDisplay.MixinGuiPlayerTabOverlay"
   ],
   "client": [
+    "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin"
   ]
