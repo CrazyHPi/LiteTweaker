@@ -1,6 +1,7 @@
 package xyz.crazyh.litetweaker.config;
 
 import xyz.crazyh.litetweaker.util.BlockBlackListHelper;
+import xyz.crazyh.litetweaker.util.EntityUtils;
 import xyz.crazyh.litetweaker.util.RandomUtils;
 import xyz.crazyh.litetweaker.util.autoInventoryProcess.DropPlayerInventory;
 
@@ -30,7 +31,7 @@ public class Callbacks {
         TweaksToggle.RISE_SOUND_CHANNEL.getBooleanConfig().setValueLoadCallback(newValue -> RandomUtils.riseSoundChannel(newValue, true));
         TweaksToggle.RISE_SOUND_CHANNEL.getBooleanConfig().setValueChangeCallback((newValue, oldValue) -> RandomUtils.riseSoundChannel(newValue, false));
 
-        //Configs.Generic.ENTITY_HIT_LIST.setValueLoadCallback(EntityUtils::updateEntityHitRestriction);
-        //Configs.Generic.ENTITY_HIT_LIST.setValueChangeCallback(((newValue, oldValue) -> EntityUtils.updateEntityHitRestriction(newValue)));
+        Configs.Generic.ENTITY_HIT_LIST.setValueLoadCallback(EntityUtils::updateEntityHitRestriction);
+        Configs.Generic.ENTITY_HIT_LIST.setValueChangeCallback(((newValue, oldValue) -> EntityUtils.updateEntityHitRestriction(newValue)));
     }
 }

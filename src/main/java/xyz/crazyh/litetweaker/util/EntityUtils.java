@@ -12,11 +12,11 @@ import java.util.Comparator;
 import java.util.List;
 
 public class EntityUtils {
-    public static boolean checkEntityBlackList(String name) {
-        String[] s = name.split("\\.");
-
-        return Configs.Generic.ENTITY_HIT_LIST.getValuesAsString().contains(s[s.length - 1]);
-    }
+//    public static boolean checkEntityBlackList(String name) {
+//        String[] s = name.split("\\.");
+//
+//        return Configs.Generic.ENTITY_HIT_LIST.getValuesAsString().contains(s[s.length - 1]);
+//    }
 
     //not used yet
     public static final UsageRestriction<Class<? extends Entity>> entityHitRestriction = new UsageRestriction<>();

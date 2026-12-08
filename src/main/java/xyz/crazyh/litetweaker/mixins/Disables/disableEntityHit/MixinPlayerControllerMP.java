@@ -30,7 +30,7 @@ public abstract class MixinPlayerControllerMP {
             cancellable = true
     )
     private void disableEntityHit(EntityPlayer playerIn, Entity targetEntity, CallbackInfo ci) {
-        if (DisableToggle.DISABLE_ENTITY_HIT.getBooleanValue() && EntityUtils.checkEntityBlackList(targetEntity.getClass().getName())) {
+        if (DisableToggle.DISABLE_ENTITY_HIT.getBooleanValue() && EntityUtils.checkEntityBlackList(targetEntity.getClass())) {
             ci.cancel();
         }
     }
