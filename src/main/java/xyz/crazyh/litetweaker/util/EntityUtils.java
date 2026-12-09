@@ -5,20 +5,22 @@ import malilib.util.restriction.UsageRestriction;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityList;
 import net.minecraft.util.ResourceLocation;
-import xyz.crazyh.litetweaker.config.Configs;
 
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 
 public class EntityUtils {
-//    public static boolean checkEntityBlackList(String name) {
-//        String[] s = name.split("\\.");
-//
-//        return Configs.Generic.ENTITY_HIT_LIST.getValuesAsString().contains(s[s.length - 1]);
-//    }
+    // string list based entity list
+    // not used
+    public static boolean checkEntityBlackList(String name) {
+        String[] s = name.split("\\.");
 
-    //not used yet
+        //
+//        return Configs.Generic.ENTITY_HIT_LIST.getValuesAsString().contains(s[s.length - 1]);
+        return false;
+    }
+
     public static final UsageRestriction<Class<? extends Entity>> entityHitRestriction = new UsageRestriction<>();
 
     public static boolean checkEntityBlackList(Class<? extends Entity> entity) {
@@ -30,19 +32,12 @@ public class EntityUtils {
     }
 
     public static String getEntityRegistryName(Class<? extends Entity> entity) {
-        try {
-            return EntityList.REGISTRY.getNameForObject(entity).toString();
-        } catch (Exception e) {
-            return "?";
-        }
+        ResourceLocation name = EntityList.REGISTRY.getNameForObject(entity);
+        return name == null ? "entity" : name.toString();
     }
 
     public static Class<? extends Entity> getEntityByRegistryName(String name) {
-        try {
-            return EntityList.REGISTRY.getObject(new ResourceLocation(name));
-        } catch (Exception e) {
-            return null;
-        }
+        return EntityList.REGISTRY.getObject(new ResourceLocation(name));
     }
 
     public static List<Class<? extends Entity>> getEntityList() {
