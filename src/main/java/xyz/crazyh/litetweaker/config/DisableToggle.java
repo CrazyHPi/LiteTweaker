@@ -25,7 +25,6 @@ public enum DisableToggle implements ConfigInfo {
     DISABLE_BLOCK_HIT("disableBlockHit", false),
     DISABLE_BOSS_BAR("disableBossBar", false),
     DISABLE_COMMANDBLOCK_OUTPUT_TO_CONSOLE("disableCommandblockOutputToConsole", false),
-    //DISABLE_ENDER_PEARL_COOLDOWN("disableEnderPearlCooldown", false),
     DISABLE_ENTITY_HIT("disableEntityHit", false),
     DISABLE_EXPLOSION_SOUND("disableExplosionSound", false),
     DISABLE_PUMPKIN_OVERLAY("disablePumpkinOverlay", false),
@@ -33,6 +32,7 @@ public enum DisableToggle implements ConfigInfo {
     DISABLE_SLIME_BOUNCE("disableSlimeBounce", false),
     DISABLE_SLOW_DOWN("disableSlowDown", false),
     DISABLE_SNEAK_SLOW_DOWN("disableSneakSlowDown", false),
+    DISABLE_SOUNDS("disableSounds"),
     DISABLE_UNKNOWN_WARNINGS("disableUnknownWarnings", false),
     DISABLE_VIGNETTING("disableVignetting", false),
     DISABLE_WATER_FOV("disableWaterFov", false),
@@ -45,6 +45,10 @@ public enum DisableToggle implements ConfigInfo {
 
     private final BooleanConfig toggleStatus;
     private final HotkeyConfig toggleHotkey;
+
+    DisableToggle(String name) {
+        this(name, false);
+    }
 
     DisableToggle(String name, boolean defaultValue) {
         this(name, defaultValue, KeyBindSettings.INGAME_DEFAULT);

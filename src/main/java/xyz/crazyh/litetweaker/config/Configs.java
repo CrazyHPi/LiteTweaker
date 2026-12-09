@@ -17,6 +17,7 @@ import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import xyz.crazyh.litetweaker.Reference;
 import xyz.crazyh.litetweaker.config.listConfig.EntityListConfig;
+import xyz.crazyh.litetweaker.config.listConfig.SoundListConfig;
 import xyz.crazyh.litetweaker.util.autoInventoryProcess.AutoDropContainerType;
 
 import java.util.List;
@@ -50,6 +51,7 @@ public class Configs {
         public static final BlackWhiteListConfig<Class<? extends Entity>> ENTITY_HIT_LIST = new BlackWhiteListConfig<>("entityHitList", EntityListConfig.entities(UsageRestriction.ListType.BLACKLIST, ImmutableList.of(EntityEnderCrystal.class), ImmutableList.of()));
         public static final BlockListConfig PERIMETER_WALL_LIST = BlockListConfig.create("perimeterWallList", ImmutableList.of(Blocks.SANDSTONE, Blocks.NETHERRACK));
         public static final BlackWhiteListConfig<Item> ITEM_DROP_LIST = new BlackWhiteListConfig<>("itemDropList", BlackWhiteList.itemNames((UsageRestriction.ListType.WHITELIST), ImmutableList.of(), ImmutableList.of("minecraft:stone")));
+        public static final SoundListConfig DISABLED_SOUND_LIST = SoundListConfig.create("disabledSoundList", ImmutableList.of());
 
         public static final ImmutableList<ConfigOption<?>> OPTIONS = ImmutableList.of(
                 ADDITIONAL_BLOCK_BREAKING_COOLDOWN,
@@ -72,7 +74,8 @@ public class Configs {
                 ITEM_DROP_LIST,
                 MAX_CHAT_HEIGHT,
                 MAX_CHAT_WIDTH,
-                PERIMETER_WALL_LIST
+                PERIMETER_WALL_LIST,
+                DISABLED_SOUND_LIST
         );
 
         public static final List<Hotkey> OPTIONS_HOTKEY = ImmutableList.of(

@@ -18,8 +18,6 @@
     "Disables.disableBlockHit.MixinPlayerControllerMP",
     "Disables.disableBossBar.MixinGuiBossOverlay",
     "Disables.disableCommandblockOutputToConsole.MixinServerCommandManager",
-    "Disables.disableEnderPearlCooldown.MixinItemEnderPearl",
-    "Disables.disableEnderPearlCooldown.MixinNetHandlerPlayClient",
     "Disables.disableEntityHit.MixinPlayerControllerMP",
     "Disables.disableExplosionSound.WorldClientMixin",
     "Disables.disablePlayerSlowDown.MixinBlockSoulSand",
@@ -70,6 +68,7 @@
     "Tweaks.tabPingDisplay.MixinGuiPlayerTabOverlay"
   ],
   "client": [
+    "Disables.disableSounds.WorldClientMixin",
     "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin"

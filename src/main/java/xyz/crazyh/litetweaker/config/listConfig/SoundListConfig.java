@@ -2,10 +2,9 @@ package xyz.crazyh.litetweaker.config.listConfig;
 
 import com.google.common.collect.ImmutableList;
 import malilib.config.option.list.ValueListConfig;
-import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
+import xyz.crazyh.litetweaker.util.SoundUtils;
 
-import java.util.ArrayList;
 import java.util.List;
 import java.util.function.Function;
 
@@ -16,22 +15,6 @@ public class SoundListConfig extends ValueListConfig<SoundEvent> {
     }
 
     public static SoundListConfig create(String name, List<SoundEvent> defaultValues) {
-        return new SoundListConfig(name, ImmutableList.copyOf(defaultValues), SoundListConfig::getSoundEventName, SoundListConfig::getSoundEvent);
-    }
-
-    public static SoundEvent getSoundEvent(String name) {
-        return SoundEvent.REGISTRY.getObject(new ResourceLocation(name));
-    }
-
-    public static String getSoundEventName(SoundEvent soundEvent) {
-        ResourceLocation name = SoundEvent.REGISTRY.getNameForObject(soundEvent);
-        return name == null ? soundEvent.toString() : name.toString();
-    }
-
-    public static List<SoundEvent> getRegisteredSounds() {
-        List<SoundEvent> events = new ArrayList<>();
-
-        SoundEvent.REGISTRY.forEach(events::add);
-        return events;
+        return new SoundListConfig(name, ImmutableList.copyOf(defaultValues), SoundUtils::getSoundEventName, SoundUtils::getSoundEvent);
     }
 }

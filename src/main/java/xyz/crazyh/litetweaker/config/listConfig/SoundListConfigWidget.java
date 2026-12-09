@@ -8,6 +8,7 @@ import malilib.gui.widget.list.entry.config.list.BaseValueListConfigWidget;
 import malilib.util.StringUtils;
 import net.minecraft.init.SoundEvents;
 import net.minecraft.util.SoundEvent;
+import xyz.crazyh.litetweaker.util.SoundUtils;
 
 public class SoundListConfigWidget extends BaseValueListConfigWidget<SoundEvent, SoundListConfig> {
     public SoundListConfigWidget(SoundListConfig config, DataListEntryWidgetData constructData, ConfigWidgetContext ctx) {
@@ -24,8 +25,8 @@ public class SoundListConfigWidget extends BaseValueListConfigWidget<SoundEvent,
                 config,
                 this::updateWidgetState,
                 () -> SoundEvents.UI_BUTTON_CLICK,
-                SoundListConfig::getRegisteredSounds,
-                SoundListConfig::getSoundEventName,
+                SoundUtils::getRegisteredSounds,
+                SoundUtils::getSoundEventName,
                 null,
                 title
         );
