@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.config.option;
+package xyz.crazyh.litetweaker.config.listConfig;
 
 import com.google.common.collect.ImmutableList;
 import malilib.config.option.list.ValueListConfig;

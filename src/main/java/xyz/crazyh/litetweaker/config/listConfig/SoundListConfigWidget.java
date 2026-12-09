@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.config.option;
+package xyz.crazyh.litetweaker.config.listConfig;
 
 import malilib.gui.config.ConfigWidgetContext;
 import malilib.gui.widget.button.BaseValueListEditButton;

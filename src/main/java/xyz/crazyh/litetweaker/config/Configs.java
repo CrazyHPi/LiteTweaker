@@ -7,7 +7,6 @@ import malilib.config.category.ConfigOptionCategory;
 import malilib.config.option.*;
 import malilib.config.option.list.BlackWhiteListConfig;
 import malilib.config.option.list.BlockListConfig;
-import malilib.config.option.list.StringListConfig;
 import malilib.config.value.BlackWhiteList;
 import malilib.input.Hotkey;
 import malilib.util.restriction.UsageRestriction;
@@ -17,7 +16,7 @@ import net.minecraft.entity.item.EntityEnderCrystal;
 import net.minecraft.init.Blocks;
 import net.minecraft.item.Item;
 import xyz.crazyh.litetweaker.Reference;
-import xyz.crazyh.litetweaker.config.option.EntityListConfig;
+import xyz.crazyh.litetweaker.config.listConfig.EntityListConfig;
 import xyz.crazyh.litetweaker.util.autoInventoryProcess.AutoDropContainerType;
 
 import java.util.List;
@@ -46,9 +45,9 @@ public class Configs {
         public static final IntegerConfig MAX_CHAT_WIDTH = new IntegerConfig("maxChatWidth", 280, 280, 1000);
 
         public static final BlackWhiteListConfig<Block> BLOCK_HIT_LIST = new BlackWhiteListConfig<>("blockHitList", BlackWhiteList.blocks(UsageRestriction.ListType.BLACKLIST, ImmutableList.of(Blocks.DRAGON_EGG), ImmutableList.of()));
-//        public static final StringListConfig ENTITY_HIT_LIST = new StringListConfig("entityHitList", ImmutableList.of("EntityEnderCrystal"));
+        //        public static final StringListConfig ENTITY_HIT_LIST = new StringListConfig("entityHitList", ImmutableList.of("EntityEnderCrystal"));
         //not usable cuz forge messing with registry
-        public static final BlackWhiteListConfig<Class <? extends Entity>> ENTITY_HIT_LIST = new BlackWhiteListConfig<>("entityHitList", EntityListConfig.entities(UsageRestriction.ListType.BLACKLIST, ImmutableList.of(EntityEnderCrystal.class), ImmutableList.of()));
+        public static final BlackWhiteListConfig<Class<? extends Entity>> ENTITY_HIT_LIST = new BlackWhiteListConfig<>("entityHitList", EntityListConfig.entities(UsageRestriction.ListType.BLACKLIST, ImmutableList.of(EntityEnderCrystal.class), ImmutableList.of()));
         public static final BlockListConfig PERIMETER_WALL_LIST = BlockListConfig.create("perimeterWallList", ImmutableList.of(Blocks.SANDSTONE, Blocks.NETHERRACK));
         public static final BlackWhiteListConfig<Item> ITEM_DROP_LIST = new BlackWhiteListConfig<>("itemDropList", BlackWhiteList.itemNames((UsageRestriction.ListType.WHITELIST), ImmutableList.of(), ImmutableList.of("minecraft:stone")));
 
