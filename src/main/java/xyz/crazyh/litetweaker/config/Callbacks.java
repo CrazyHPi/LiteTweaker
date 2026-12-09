@@ -29,8 +29,8 @@ public class Callbacks {
         Configs.Generic.ITEM_DROP_LIST.setValueLoadCallback(DropPlayerInventory::updateItemDropList);
         Configs.Generic.ITEM_DROP_LIST.setValueChangeCallback(((newValue, oldValue) -> DropPlayerInventory.updateItemDropList(newValue)));
 
-        TweaksToggle.RISE_SOUND_CHANNEL.getBooleanConfig().setValueLoadCallback(newValue -> RandomUtils.riseSoundChannel(newValue, false));
-        TweaksToggle.RISE_SOUND_CHANNEL.getBooleanConfig().setValueChangeCallback((newValue, oldValue) -> RandomUtils.riseSoundChannel(newValue, false));
+        TweaksToggle.RAISE_SOUND_CHANNEL.getBooleanConfig().setValueLoadCallback(newValue -> RandomUtils.riseSoundChannel(newValue, false));
+        TweaksToggle.RAISE_SOUND_CHANNEL.getBooleanConfig().setValueChangeCallback((newValue, oldValue) -> RandomUtils.riseSoundChannel(newValue, false));
 
         TweaksToggle.REDUCE_SOUND_VOLUME.getBooleanConfig().setValueChangeCallback(((newValue, oldValue) -> SoundUtils.SOUND_COUNTER.clear()));
 

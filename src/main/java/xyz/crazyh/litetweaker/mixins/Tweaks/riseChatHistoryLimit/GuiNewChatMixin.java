@@ -13,7 +13,7 @@ public abstract class GuiNewChatMixin {
             constant = @Constant(intValue = 100)
     )
     private int riseChatLimit(int constant) {
-        if (TweaksToggle.RISE_CHAT_HISTORY_LIMIT.getBooleanValue()) {
+        if (TweaksToggle.RAISE_CHAT_HISTORY_LIMIT.getBooleanValue()) {
             return 23333;
         }
         return constant;

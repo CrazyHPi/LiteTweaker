@@ -47,7 +47,6 @@
     "Tweaks.clientTimeOverride.MixinWorldInfo",
     "Tweaks.creativeNoClip.MixinEntityPlayer",
     "Tweaks.creativeNoClip.MixinEntityRenderer",
-    "Tweaks.entityCulling.MixinRenderItemFrame",
     "Tweaks.maxChatSize.GuiNewChatMixin",
     "Tweaks.miningGhostBlockFix.MixinPlayerControllerMP",
     "Tweaks.newNoteBlock.MixinBlockNote",
