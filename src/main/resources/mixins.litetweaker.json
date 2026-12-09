@@ -63,6 +63,7 @@
     "Tweaks.quickBlockSwapper.MixinPlayerControllerMP",
     "Tweaks.RawInput.MouseHelperMixin",
     "Tweaks.reducedBossBar.MixinGuiBossOverlay",
+    "Tweaks.reduceSoundVolume.WorldClientMixin",
     "Tweaks.riseChatHistoryLimit.GuiNewChatMixin",
     "Tweaks.stepUp.MixinEntityPlayerSP",
     "Tweaks.tabPingDisplay.MixinGuiPlayerTabOverlay"
@@ -71,6 +72,7 @@
     "Disables.disableSounds.WorldClientMixin",
     "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
     "Events.MinecraftMixin",
-    "Events.NetHandlerPlayClientMixin"
+    "Events.NetHandlerPlayClientMixin",
+    "Tweaks.reduceSoundVolume.MinecraftMixin"
   ]
 }

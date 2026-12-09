@@ -44,6 +44,7 @@ public enum TweaksToggle implements ConfigInfo {
     REDUCED_BOSS_BAR("reducedBossBar", false),
     RISE_CHAT_HISTORY_LIMIT("riseChatHistoryLimit", false),
     RISE_SOUND_CHANNEL("riseSoundChannel", false),
+    REDUCE_SOUND_VOLUME("reduceSoundVolume"),
     STEP_UP("stepUp", false),
     TAB_PING_DISPLAY("tabPingDisplay", false),
     ;
@@ -54,6 +55,10 @@ public enum TweaksToggle implements ConfigInfo {
 
     private final BooleanConfig toggleStatus;
     private final HotkeyConfig toggleHotkey;
+
+    TweaksToggle(String name) {
+        this(name, false);
+    }
 
     TweaksToggle(String name, boolean defaultValue) {
         this(name, defaultValue, KeyBindSettings.INGAME_DEFAULT);

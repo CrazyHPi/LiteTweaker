@@ -4,9 +4,13 @@ import net.minecraft.util.ResourceLocation;
 import net.minecraft.util.SoundEvent;
 
 import java.util.ArrayList;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 
 public class SoundUtils {
+    public static final Map<SoundEvent, Integer> SOUND_COUNTER = new HashMap<>();
+
     public static SoundEvent getSoundEvent(String name) {
         return SoundEvent.REGISTRY.getObject(new ResourceLocation(name));
     }

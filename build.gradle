@@ -22,6 +22,8 @@ repositories {
 //}
 
 loom {
+    accessWidenerPath = file("src/main/resources/litetweaker.accesswidener")
+
     runs {
         client { preferGradleTask = false }
         server { preferGradleTask = false }
