@@ -1,16 +1,15 @@
 package xyz.crazyh.litetweaker.config;
 
 import malilib.config.JsonModConfig;
-import malilib.event.ClientWorldChangeHandler;
 import malilib.event.InitializationHandler;
 import malilib.event.dispatch.InitializationDispatcherImpl;
 import malilib.gui.config.ConfigSearchInfo;
 import malilib.registry.Registry;
-import net.minecraft.client.multiplayer.WorldClient;
-import xyz.crazyh.litetweaker.LiteTweaker;
 import xyz.crazyh.litetweaker.Reference;
 import xyz.crazyh.litetweaker.config.option.EntityListConfig;
 import xyz.crazyh.litetweaker.config.option.EntityListConfigWidget;
+import xyz.crazyh.litetweaker.config.option.SoundListConfig;
+import xyz.crazyh.litetweaker.config.option.SoundListConfigWidget;
 import xyz.crazyh.litetweaker.gui.ConfigScreen;
 import xyz.crazyh.litetweaker.gui.DisableToggleConfigWidget;
 import xyz.crazyh.litetweaker.gui.TweaksToggleConfigWidget;
@@ -53,6 +52,8 @@ public class InitHandler implements InitializationHandler {
 
         //EntityListConfig
         Registry.CONFIG_WIDGET.registerConfigWidgetFactory(EntityListConfig.class, EntityListConfigWidget::new);
+        //SoundListConfig
+        Registry.CONFIG_WIDGET.registerConfigWidgetFactory(SoundListConfig.class, SoundListConfigWidget::new);
 
         //input
         Registry.HOTKEY_MANAGER.registerHotkeyProvider(LiteTweakerHotkeyProvider.INSTANCE);
