@@ -72,6 +72,7 @@
     "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin",
+    "Tweaks.fastServerList.BootstrapMixin",
     "Tweaks.reduceSoundVolume.MinecraftMixin"
   ]
 }

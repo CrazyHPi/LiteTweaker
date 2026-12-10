@@ -30,6 +30,7 @@ public enum TweaksToggle implements ConfigInfo {
     //TODO CREATIVE_FLY_NO_DRAG("creativeFlyNoDrag", false),
     CREATIVE_NO_CLIP("creativeNoClip", false),
     FAKE_NIGHT_VISION("fakeNightVision", false),
+    FAST_SERVER_LIST("fastServerList", true),
     MINING_GHOST_BLOCK_FIX("miningGhostBlockFix", false),
     NEW_NOTE_BLOCK("newNoteBlock", false),
     NO_FALL("noFall", false),
