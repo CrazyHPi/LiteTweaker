@@ -44,6 +44,7 @@ public class Configs {
         public static final StringConfig CUSTOM_TITLE = new StringConfig("customTitle", "Minecraft 1.12.2");
         public static final IntegerConfig MAX_CHAT_HEIGHT = new IntegerConfig("maxChatHeight", 180, 180, 1000);
         public static final IntegerConfig MAX_CHAT_WIDTH = new IntegerConfig("maxChatWidth", 280, 280, 1000);
+        public static final DoubleConfig STEP_UP_HEIGHT = new DoubleConfig("stepUpHeight", 1.125, 0.1, 10);
 
         public static final BlackWhiteListConfig<Block> BLOCK_HIT_LIST = new BlackWhiteListConfig<>("blockHitList", BlackWhiteList.blocks(UsageRestriction.ListType.BLACKLIST, ImmutableList.of(Blocks.DRAGON_EGG), ImmutableList.of()));
         //        public static final StringListConfig ENTITY_HIT_LIST = new StringListConfig("entityHitList", ImmutableList.of("EntityEnderCrystal"));
@@ -75,7 +76,8 @@ public class Configs {
                 MAX_CHAT_HEIGHT,
                 MAX_CHAT_WIDTH,
                 PERIMETER_WALL_LIST,
-                DISABLED_SOUND_LIST
+                DISABLED_SOUND_LIST,
+                STEP_UP_HEIGHT
         );
 
         public static final List<Hotkey> OPTIONS_HOTKEY = ImmutableList.of(
