@@ -1,7 +1,7 @@
 {
   "textures": {
-    "all": "blocks/fakesv",
-    "particle": "blocks/fakesv"
+    "all": "litetweaker:blocks/structure_void",
+    "particle": "minecraft:items/structure_void"
   },
   "elements": [
     {   "from": [ 5, 5, 5 ],

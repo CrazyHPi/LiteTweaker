@@ -1,5 +1,6 @@
 package xyz.crazyh.litetweaker.config;
 
+import net.minecraft.client.Minecraft;
 import xyz.crazyh.litetweaker.util.BlockBlackListHelper;
 import xyz.crazyh.litetweaker.util.EntityUtils;
 import xyz.crazyh.litetweaker.util.RandomUtils;
@@ -33,6 +34,9 @@ public class Callbacks {
         TweaksToggle.RAISE_SOUND_CHANNEL.getBooleanConfig().setValueChangeCallback((newValue, oldValue) -> RandomUtils.riseSoundChannel(newValue, false));
 
         TweaksToggle.REDUCE_SOUND_VOLUME.getBooleanConfig().setValueChangeCallback(((newValue, oldValue) -> SoundUtils.SOUND_COUNTER.clear()));
+
+        TweaksToggle.ALWAYS_RENDER_BARRIER_MODEL.getBooleanConfig().setValueChangeCallback((n, o) -> Minecraft.getMinecraft().renderGlobal.loadRenderers());
+        TweaksToggle.ALWAYS_RENDER_STRUCTURE_VOID_MODEL.getBooleanConfig().setValueChangeCallback((n, o) -> Minecraft.getMinecraft().renderGlobal.loadRenderers());
 
         Configs.Generic.ENTITY_HIT_LIST.setValueLoadCallback(EntityUtils::updateEntityHitRestriction);
         Configs.Generic.ENTITY_HIT_LIST.setValueChangeCallback(((newValue, oldValue) -> EntityUtils.updateEntityHitRestriction(newValue)));

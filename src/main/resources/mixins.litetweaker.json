@@ -7,7 +7,6 @@
     "minVersion": "0.5.2"
   },
   "mixins": [
-    "Accessors.BlockAccessor",
     "Accessors.BlocksAccessor",
     "Accessors.EntityAccessor",
     "Accessors.MinecraftAccessor",
@@ -31,12 +30,8 @@
     "Disables.disableWaterFov.MixinEntityRenderer",
     "Disables.disableWitherSound.WorldClientMixin",
     "Tweaks.additionalBlockBreakingCooldown.MixinPlayerControllerMP",
-    "Tweaks.alwaysRenderBarrierModel.MixinBlock",
     "Tweaks.alwaysRenderBarrierModel.MixinBlockBarrier",
-    "Tweaks.alwaysRenderBarrierModel.MixinBlockRenderDispatcher",
     "Tweaks.alwaysRenderBarrierParticles.MixinWorldClient",
-    "Tweaks.alwaysRenderStructureVoidModel.MixinBlock",
-    "Tweaks.alwaysRenderStructureVoidModel.MixinBlockRenderDispatcher",
     "Tweaks.alwaysRenderStructureVoidModel.MixinBlockStructureVoid",
     "Tweaks.anvilRenameCopy.MixinGuiRepair",
     "Tweaks.autoDropAndFillContainer.MixinNetHandlerPlayClient",
@@ -72,6 +67,7 @@
     "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin",
+    "Tweaks.alwaysRenderModels.MixinBlockModelShapes",
     "Tweaks.fastServerList.BootstrapMixin",
     "Tweaks.reduceSoundVolume.MinecraftMixin"
   ]

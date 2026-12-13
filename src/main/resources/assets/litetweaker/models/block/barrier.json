@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_all",
+    "textures": {
+        "all": "litetweaker:blocks/barrier",
+        "particle": "minecraft:items/barrier"
+    }
+}
