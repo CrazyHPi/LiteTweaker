@@ -40,6 +40,7 @@ public class Configs {
         public static final IntegerConfig AUTO_DROP_INVENTORY_INTERVAL = new IntegerConfig("autoDropInventoryInterval", 100, 1, 12000);
 
         public static final IntegerConfig BACKGROUND_FPS_LIMIT = new IntegerConfig("backgroundFPSLimit", -1, -1, 999);
+        public static final IntegerConfig CLEAR_GHOST_BLOCK_RANGE = new IntegerConfig("clearGhostBlockRange", 6, 1, 10);
         public static final IntegerConfig CLIENT_TIME = new IntegerConfig("clientTime", 6000, 0, 24000);
         public static final StringConfig CUSTOM_TITLE = new StringConfig("customTitle", "Minecraft 1.12.2");
         public static final IntegerConfig MAX_CHAT_HEIGHT = new IntegerConfig("maxChatHeight", 180, 180, 1000);
@@ -77,7 +78,8 @@ public class Configs {
                 MAX_CHAT_WIDTH,
                 PERIMETER_WALL_LIST,
                 DISABLED_SOUND_LIST,
-                STEP_UP_HEIGHT
+                STEP_UP_HEIGHT,
+                CLEAR_GHOST_BLOCK_RANGE
         );
 
         public static final List<Hotkey> OPTIONS_HOTKEY = ImmutableList.of(

@@ -51,7 +51,7 @@ public class AntiGhostBlock {
         }
 
         BlockPos pos = playerSP.getPosition();
-        int range = 4;
+        int range = Configs.Generic.CLEAR_GHOST_BLOCK_RANGE.getIntegerValue();
 
         for (int i = -range; i <= range; i++) {
             for (int j = -range; j <= range; j++) {
@@ -102,7 +102,7 @@ public class AntiGhostBlock {
 
         BlockPos playerPos = playerSP.getPosition();
 
-        int range = 4;
+        int range = Configs.Generic.CLEAR_GHOST_BLOCK_RANGE.getIntegerValue();
         for (int i = -range; i <= range; i++) {
             for (int j = -range; j <= range; j++) {
                 for (int k = -range; k <= range; k++) {
