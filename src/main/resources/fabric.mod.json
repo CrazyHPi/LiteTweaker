@@ -15,6 +15,9 @@
     ],
     "preLaunch": [
       "xyz.crazyh.litetweaker.LiteTweaker::preLaunch"
+    ],
+    "modmenu" : [
+      "xyz.crazyh.litetweaker.config.modmenu.ModMenuImpl"
     ]
   },
   "mixins": [
