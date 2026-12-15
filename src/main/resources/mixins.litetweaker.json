@@ -65,6 +65,7 @@
   "client": [
     "Disables.disableSounds.WorldClientMixin",
     "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
+    "Disables.disableUnknownWarnings.RealmsBridgeMixin",
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin",
     "Tweaks.alwaysRenderModels.MixinBlockModelShapes",
