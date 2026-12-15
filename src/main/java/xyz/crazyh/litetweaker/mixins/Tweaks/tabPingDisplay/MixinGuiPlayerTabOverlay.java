@@ -16,6 +16,7 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
+import xyz.crazyh.litetweaker.util.PingIconColors;
 
 import java.util.List;
 
@@ -44,21 +45,19 @@ public abstract class MixinGuiPlayerTabOverlay {
                     value = "INVOKE",
                     target = "Lnet/minecraft/client/gui/GuiPlayerTabOverlay;drawPing(IIILnet/minecraft/client/network/NetworkPlayerInfo;)V"
             ),
-            locals = LocalCapture.CAPTURE_FAILEXCEPTION,
-            cancellable = true
+            locals = LocalCapture.CAPTURE_FAILEXCEPTION
     )
     private void renderPing(int width, Scoreboard scoreboardIn, ScoreObjective scoreObjectiveIn, CallbackInfo ci, NetHandlerPlayClient nethandlerplayclient, List list, int i, int j, int l3, int i4, int j4, boolean flag, int l, int i1, int j1, int k1, int l1, List list1, List list2, int k4, int l4, int i5, int j2, int k2, NetworkPlayerInfo networkplayerinfo1) {
         //shamelessly stolen from: https://github.com/vladmarica/better-ping-display/tree/1.12.2
 
         if (TweaksToggle.TAB_PING_DISPLAY.getBooleanValue()) {
-            String pingString = String.format("%dms", networkplayerinfo1.getResponseTime());
-            int pingWidth = mc.fontRenderer.getStringWidth(pingString);
-            mc.fontRenderer.drawStringWithShadow(
-                    pingString,
-                    (float) i1 + j2 - pingWidth + PING_TEXT_RENDER_OFFSET - (flag ? PLAYER_ICON_WIDTH : 0),
-                    (float) k2,
-                    0xA0A0A0
-            );
+            int ping = networkplayerinfo1.getResponseTime();
+            String value = Integer.toString(ping);
+            int unitX = i1 + j2 + PING_TEXT_RENDER_OFFSET - (flag ? PLAYER_ICON_WIDTH : 0)
+                    - mc.fontRenderer.getStringWidth("ms");
+            mc.fontRenderer.drawStringWithShadow(value, unitX - mc.fontRenderer.getStringWidth(value), k2,
+                    PingIconColors.forPing(ping));
+            mc.fontRenderer.drawStringWithShadow("ms", unitX, k2, 0xA0A0A0);
         }
     }
 
