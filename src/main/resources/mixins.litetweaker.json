@@ -68,6 +68,7 @@
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin",
     "Tweaks.alwaysRenderModels.MixinBlockModelShapes",
+    "Tweaks.classicIcon.MinecraftMixin",
     "Tweaks.fastServerList.BootstrapMixin",
     "Tweaks.fenceJumper.MixinEntityPlayer",
     "Tweaks.reduceSoundVolume.MinecraftMixin"

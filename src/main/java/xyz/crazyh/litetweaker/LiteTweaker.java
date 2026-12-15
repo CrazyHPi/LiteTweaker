@@ -13,6 +13,13 @@ public class LiteTweaker implements ClientModInitializer {
     public static final Logger LOGGER = LogManager.getLogger(Reference.MOD_NAME);
 
     /**
+     * Fabric Loader preLaunch entrypoint
+     */
+    public void preLaunch() {
+        IconStorage.init();
+    }
+
+    /**
      * Called by the OSL entrypoint system very early in the client initialisation cycle,
      * before the game is fully initialised.
      */

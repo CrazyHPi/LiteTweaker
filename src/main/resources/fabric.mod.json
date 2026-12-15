@@ -12,6 +12,9 @@
   "entrypoints": {
     "client-init": [
       "xyz.crazyh.litetweaker.LiteTweaker"
+    ],
+    "preLaunch": [
+      "xyz.crazyh.litetweaker.LiteTweaker::preLaunch"
     ]
   },
   "mixins": [
