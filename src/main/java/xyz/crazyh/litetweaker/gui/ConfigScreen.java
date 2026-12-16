@@ -9,6 +9,7 @@ import malilib.gui.config.BaseConfigTab;
 import malilib.gui.config.ConfigTab;
 import malilib.gui.tab.ScreenTab;
 import malilib.util.data.ModInfo;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.gui.GuiScreen;
 import xyz.crazyh.litetweaker.Reference;
 import xyz.crazyh.litetweaker.config.Configs;
@@ -71,6 +72,10 @@ public class ConfigScreen {
 
     private static ImmutableList<ConfigInfo> getHotKeys() {
         ArrayList<ConfigInfo> list = new ArrayList<>(Hotkeys.HOTKEY_LIST);
+
+        if (!FabricLoader.getInstance().isDevelopmentEnvironment()) {
+            list.remove(Hotkeys.DEBUG);
+        }
 
         ConfigUtils.sortConfigsInPlaceByDisplayName(list);
 

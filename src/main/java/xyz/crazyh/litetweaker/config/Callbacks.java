@@ -1,12 +1,9 @@
 package xyz.crazyh.litetweaker.config;
 
+import malilib.input.ActionResult;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.network.NetHandlerPlayClient;
-import xyz.crazyh.litetweaker.util.BlockBlackListHelper;
-import xyz.crazyh.litetweaker.util.EntityUtils;
-import xyz.crazyh.litetweaker.util.PacketDelayer;
-import xyz.crazyh.litetweaker.util.RandomUtils;
-import xyz.crazyh.litetweaker.util.SoundUtils;
+import xyz.crazyh.litetweaker.util.*;
 import xyz.crazyh.litetweaker.util.autoInventoryProcess.DropPlayerInventory;
 
 public class Callbacks {
@@ -19,6 +16,11 @@ public class Callbacks {
         Hotkeys.SWAP_BLOCK.createCallbackForAction(Actions.SWAP_BLOCK);
         Hotkeys.TOGGLE_ELYTRA_FLYING.createCallbackForAction(Actions.TOGGLE_ELYTRA_FLYING);
         Hotkeys.DROP_INVENTORY.createCallbackForAction(Actions.DROP_INVENTORY);
+
+        Hotkeys.DEBUG.setHotkeyCallback((action, key) -> {
+
+            return ActionResult.SUCCESS;
+        });
 
         Configs.Generic.CUSTOM_TITLE.setValueLoadCallback(RandomUtils::changeTitle);
         Configs.Generic.CUSTOM_TITLE.setValueChangeCallback((newValue, oldValue) -> RandomUtils.changeTitle(newValue));

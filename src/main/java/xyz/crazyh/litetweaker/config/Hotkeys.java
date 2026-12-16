@@ -17,6 +17,8 @@ public class Hotkeys {
     public static final HotkeyConfig TOGGLE_ELYTRA_FLYING = new HotkeyConfig("stopElytraFlying", "", KeyBindSettings.INGAME_MODIFIER);
     public static final HotkeyConfig TOGGLE_MAIN_HAND = new HotkeyConfig("toggleMainHand", "", KeyBindSettings.INGAME_MODIFIER);
 
+    public static final HotkeyConfig DEBUG = new HotkeyConfig("debug", "", KeyBindSettings.INGAME_MODIFIER);
+
     public static final List<HotkeyConfig> HOTKEY_LIST = ImmutableList.of(
             CLEAR_GHOST_BLOCK,
             CLEAR_GHOST_BLOCK_RC,
@@ -25,6 +27,7 @@ public class Hotkeys {
             REFRESH_INVENTORY,
             SWAP_BLOCK,
             TOGGLE_ELYTRA_FLYING,
-            TOGGLE_MAIN_HAND
+            TOGGLE_MAIN_HAND,
+            DEBUG
     );
 }
