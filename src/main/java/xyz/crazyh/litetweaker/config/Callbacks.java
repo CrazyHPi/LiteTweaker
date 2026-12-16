@@ -1,8 +1,10 @@
 package xyz.crazyh.litetweaker.config;
 
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.network.NetHandlerPlayClient;
 import xyz.crazyh.litetweaker.util.BlockBlackListHelper;
 import xyz.crazyh.litetweaker.util.EntityUtils;
+import xyz.crazyh.litetweaker.util.PacketDelayer;
 import xyz.crazyh.litetweaker.util.RandomUtils;
 import xyz.crazyh.litetweaker.util.SoundUtils;
 import xyz.crazyh.litetweaker.util.autoInventoryProcess.DropPlayerInventory;
@@ -29,6 +31,13 @@ public class Callbacks {
 
         Configs.Generic.ITEM_DROP_LIST.setValueLoadCallback(DropPlayerInventory::updateItemDropList);
         Configs.Generic.ITEM_DROP_LIST.setValueChangeCallback(((newValue, oldValue) -> DropPlayerInventory.updateItemDropList(newValue)));
+
+        TweaksToggle.PACKET_DELAYER.getBooleanConfig().setValueChangeCallback((enabled, oldValue) -> {
+            NetHandlerPlayClient connection = Minecraft.getMinecraft().getConnection();
+            if (!enabled && connection != null && connection.getNetworkManager().isChannelOpen()) {
+                ((PacketDelayer) connection).litetweaker$flushDelayedPackets();
+            }
+        });
 
         TweaksToggle.RAISE_SOUND_CHANNEL.getBooleanConfig().setValueLoadCallback(newValue -> RandomUtils.riseSoundChannel(newValue, false));
         TweaksToggle.RAISE_SOUND_CHANNEL.getBooleanConfig().setValueChangeCallback((newValue, oldValue) -> RandomUtils.riseSoundChannel(newValue, false));

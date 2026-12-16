@@ -35,6 +35,7 @@ public enum TweaksToggle implements ConfigInfo {
     MINING_GHOST_BLOCK_FIX("miningGhostBlockFix", false),
     NEW_NOTE_BLOCK("newNoteBlock", false),
     NO_FALL("noFall", false),
+    PACKET_DELAYER("packetDelayer", false),
     PERIMETER_WALL_HELPER("perimeterWallHelper", false),
     PICK_MORE_BLOCKS("pickMoreBlocks", false),
     PLACE_IGNORE_ENTITY("placeIgnoreEntity", false),
