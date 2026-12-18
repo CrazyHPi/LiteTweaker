@@ -43,6 +43,7 @@ public enum TweaksToggle implements ConfigInfo {
     PREVENT_DIG_BLOCKS_BELOW("preventDigBlocksBelow", false),
     QUICK_BLOCK_SWAP("quickBlockSwap", false),
     RAW_INPUT("rawInput", false),
+    CREATIVE_EXTRA_ITEM("creativeExtraItem"),
     REDUCED_BOSS_BAR("reducedBossBar", false),
     RAISE_CHAT_HISTORY_LIMIT("raiseChatHistoryLimit", false),
     RAISE_SOUND_CHANNEL("raiseSoundChannel", false),
