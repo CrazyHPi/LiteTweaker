@@ -12,7 +12,7 @@ import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
-import xyz.crazyh.litetweaker.util.ClipBoardHelper;
+import xyz.crazyh.litetweaker.helpers.ClipBoardHelper;
 
 @Mixin(GuiRepair.class)
 public abstract class MixinGuiRepair extends GuiContainer {

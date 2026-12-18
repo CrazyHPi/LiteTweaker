@@ -5,7 +5,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.ModifyArg;
-import xyz.crazyh.litetweaker.util.IconStorage;
+import xyz.crazyh.litetweaker.helpers.IconStorage;
 
 import java.io.InputStream;
 

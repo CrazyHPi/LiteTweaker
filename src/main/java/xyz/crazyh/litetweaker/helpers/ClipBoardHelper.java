@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util;
+package xyz.crazyh.litetweaker.helpers;
 
 import java.awt.*;
 import java.awt.datatransfer.Clipboard;

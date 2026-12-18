@@ -13,7 +13,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 import xyz.crazyh.litetweaker.config.DisableToggle;
-import xyz.crazyh.litetweaker.util.BlockBlackListHelper;
+import xyz.crazyh.litetweaker.helpers.BlockBlackListHelper;
 
 @Mixin(PlayerControllerMP.class)
 public abstract class MixinPlayerControllerMP {

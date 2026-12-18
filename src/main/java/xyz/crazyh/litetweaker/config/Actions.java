@@ -7,10 +7,10 @@ import malilib.action.util.ActionUtils;
 import malilib.listener.EventListener;
 import xyz.crazyh.litetweaker.Reference;
 import xyz.crazyh.litetweaker.gui.ConfigScreen;
-import xyz.crazyh.litetweaker.util.AntiGhostBlock;
+import xyz.crazyh.litetweaker.helpers.AntiGhostBlock;
 import xyz.crazyh.litetweaker.util.RandomUtils;
-import xyz.crazyh.litetweaker.util.RefreshInventory;
-import xyz.crazyh.litetweaker.util.autoInventoryProcess.DropPlayerInventory;
+import xyz.crazyh.litetweaker.helpers.RefreshInventory;
+import xyz.crazyh.litetweaker.helpers.autoInventoryProcess.DropPlayerInventory;
 
 public class Actions {
     public static final NamedAction OPEN_CONFIG_GUI = register("openConfigScreen", ConfigScreen::open);

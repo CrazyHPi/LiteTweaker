@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util;
+package xyz.crazyh.litetweaker.helpers;
 
 import malilib.overlay.message.MessageUtils;
 import net.minecraft.client.Minecraft;

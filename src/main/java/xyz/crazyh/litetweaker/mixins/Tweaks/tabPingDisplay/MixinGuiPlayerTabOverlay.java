@@ -16,7 +16,7 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import org.spongepowered.asm.mixin.injection.callback.LocalCapture;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
-import xyz.crazyh.litetweaker.util.PingIconColors;
+import xyz.crazyh.litetweaker.helpers.PingIconColors;
 
 import java.util.List;
 

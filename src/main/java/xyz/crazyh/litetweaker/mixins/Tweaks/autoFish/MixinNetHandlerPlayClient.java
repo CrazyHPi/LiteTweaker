@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
-import xyz.crazyh.litetweaker.util.AutoFish;
+import xyz.crazyh.litetweaker.helpers.AutoFish;
 
 @Mixin(NetHandlerPlayClient.class)
 public abstract class MixinNetHandlerPlayClient {

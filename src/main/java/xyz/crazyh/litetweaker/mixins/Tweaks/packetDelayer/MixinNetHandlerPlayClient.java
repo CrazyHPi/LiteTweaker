@@ -14,7 +14,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
-import xyz.crazyh.litetweaker.util.PacketDelayer;
+import xyz.crazyh.litetweaker.fakes.PacketDelayer;
 
 import java.util.ArrayDeque;
 import java.util.Queue;

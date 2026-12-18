@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util.autoInventoryProcess;
+package xyz.crazyh.litetweaker.helpers.autoInventoryProcess;
 
 import malilib.overlay.message.MessageUtils;
 import malilib.util.inventory.InventoryUtils;
@@ -10,7 +10,7 @@ import net.minecraft.inventory.Container;
 import net.minecraft.inventory.Slot;
 import net.minecraft.network.play.server.SPacketOpenWindow;
 import xyz.crazyh.litetweaker.config.Configs;
-import xyz.crazyh.litetweaker.util.RefreshInventory;
+import xyz.crazyh.litetweaker.helpers.RefreshInventory;
 
 public class FillContainer {
     public static boolean fill(SPacketOpenWindow packetIn) {

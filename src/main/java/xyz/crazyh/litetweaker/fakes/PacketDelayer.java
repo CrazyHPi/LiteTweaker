@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util;
+package xyz.crazyh.litetweaker.fakes;
 
 public interface PacketDelayer {
     void litetweaker$flushDelayedPackets();

@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util;
+package xyz.crazyh.litetweaker.helpers;
 
 import com.google.common.collect.Lists;
 import com.google.common.collect.Maps;

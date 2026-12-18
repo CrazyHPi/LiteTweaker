@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util;
+package xyz.crazyh.litetweaker.helpers;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Gui;

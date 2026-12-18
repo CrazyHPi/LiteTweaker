@@ -18,7 +18,7 @@ import net.minecraft.item.Item;
 import xyz.crazyh.litetweaker.Reference;
 import xyz.crazyh.litetweaker.config.listConfig.EntityListConfig;
 import xyz.crazyh.litetweaker.config.listConfig.SoundListConfig;
-import xyz.crazyh.litetweaker.util.autoInventoryProcess.AutoDropContainerType;
+import xyz.crazyh.litetweaker.util.DropContainerType;
 
 import java.util.List;
 
@@ -31,7 +31,7 @@ public class Configs {
         public static final HotkeyedBooleanConfig AUTO_CLEAR_GHOST_BLOCK = new HotkeyedBooleanConfig("autoClearGhostBlock", false, "");
         public static final IntegerConfig AUTO_CLEAR_GHOST_BLOCK_INTERVAL = new IntegerConfig("autoClearGhostBlockInterval", 100, 1, 1000);
         public static final HotkeyedBooleanConfig AUTO_DROP_CONTAINER = new HotkeyedBooleanConfig("autoDropContainer", false, "");
-        public static final OptionListConfig<AutoDropContainerType> AUTO_DROP_CONTAINER_TYPE = new OptionListConfig<>("autoDropContainerType", AutoDropContainerType.SHULKER, AutoDropContainerType.VALUES);
+        public static final OptionListConfig<DropContainerType> AUTO_DROP_CONTAINER_TYPE = new OptionListConfig<>("autoDropContainerType", DropContainerType.SHULKER, DropContainerType.VALUES);
         public static final HotkeyedBooleanConfig AUTO_FILL_CONTAINER = new HotkeyedBooleanConfig("autoFillContainer", false, "");
         public static final IntegerConfig AUTO_FILL_CONTAINER_LIMIT = new IntegerConfig("autoFillContainerLimit", 3, 1, 36);
         public static final HotkeyedBooleanConfig AUTO_REFRESH_INVENTORY = new HotkeyedBooleanConfig("autoRefreshInventory", false, "");

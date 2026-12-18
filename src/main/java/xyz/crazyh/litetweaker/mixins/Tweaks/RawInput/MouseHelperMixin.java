@@ -8,7 +8,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 import xyz.crazyh.litetweaker.config.TweaksToggle;
-import xyz.crazyh.litetweaker.util.RawInput;
+import xyz.crazyh.litetweaker.helpers.RawInput;
 
 @Mixin(MouseHelper.class)
 public abstract class MouseHelperMixin {

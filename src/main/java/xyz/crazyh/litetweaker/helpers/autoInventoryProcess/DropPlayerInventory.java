@@ -1,4 +1,4 @@
-package xyz.crazyh.litetweaker.util.autoInventoryProcess;
+package xyz.crazyh.litetweaker.helpers.autoInventoryProcess;
 
 import malilib.config.value.BlackWhiteList;
 import malilib.util.restriction.UsageRestriction;

@@ -1,10 +1,11 @@
-package xyz.crazyh.litetweaker.util.autoInventoryProcess;
+package xyz.crazyh.litetweaker.helpers.autoInventoryProcess;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
 import net.minecraft.inventory.ClickType;
 import net.minecraft.network.play.server.SPacketOpenWindow;
 import xyz.crazyh.litetweaker.config.Configs;
+import xyz.crazyh.litetweaker.util.DropContainerType;
 
 public class DropContainer {
     public static boolean drop(SPacketOpenWindow packetIn) {
@@ -12,7 +13,7 @@ public class DropContainer {
             Minecraft mc = Minecraft.getMinecraft();
             EntityPlayerSP playerSP = mc.player;
 
-            if (Configs.Generic.AUTO_DROP_CONTAINER_TYPE.getValue() == AutoDropContainerType.SHULKER) {
+            if (Configs.Generic.AUTO_DROP_CONTAINER_TYPE.getValue() == DropContainerType.SHULKER) {
                 if ("minecraft:shulker_box".equalsIgnoreCase(packetIn.getGuiId())) {
                     dropAllContainerItems(packetIn.getWindowId(), packetIn.getSlotCount());
                     playerSP.closeScreen();
@@ -20,7 +21,7 @@ public class DropContainer {
                 }
             }
 
-            if (Configs.Generic.AUTO_DROP_CONTAINER_TYPE.getValue() == AutoDropContainerType.ALL) {
+            if (Configs.Generic.AUTO_DROP_CONTAINER_TYPE.getValue() == DropContainerType.ALL) {
                 dropAllContainerItems(packetIn.getWindowId(), packetIn.getSlotCount());
                 playerSP.closeScreen();
                 return true;

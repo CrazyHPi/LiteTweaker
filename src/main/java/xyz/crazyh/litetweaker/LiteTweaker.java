@@ -6,8 +6,9 @@ import net.ornithemc.osl.entrypoints.api.client.ClientModInitializer;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 import xyz.crazyh.litetweaker.config.InitHandler;
+import xyz.crazyh.litetweaker.helpers.*;
 import xyz.crazyh.litetweaker.util.*;
-import xyz.crazyh.litetweaker.util.autoInventoryProcess.DropPlayerInventory;
+import xyz.crazyh.litetweaker.helpers.autoInventoryProcess.DropPlayerInventory;
 
 public class LiteTweaker implements ClientModInitializer {
     public static final Logger LOGGER = LogManager.getLogger(Reference.MOD_NAME);

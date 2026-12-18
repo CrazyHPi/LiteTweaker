@@ -3,8 +3,10 @@ package xyz.crazyh.litetweaker.config;
 import malilib.input.ActionResult;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.network.NetHandlerPlayClient;
+import xyz.crazyh.litetweaker.fakes.PacketDelayer;
+import xyz.crazyh.litetweaker.helpers.BlockBlackListHelper;
 import xyz.crazyh.litetweaker.util.*;
-import xyz.crazyh.litetweaker.util.autoInventoryProcess.DropPlayerInventory;
+import xyz.crazyh.litetweaker.helpers.autoInventoryProcess.DropPlayerInventory;
 
 public class Callbacks {
     public static void init() {
