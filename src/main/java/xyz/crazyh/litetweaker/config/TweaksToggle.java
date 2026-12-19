@@ -26,6 +26,7 @@ public enum TweaksToggle implements ConfigInfo {
     AUTO_FISH("autoFish", false),
     AUTO_RESPAWN("autoRespawn", false),
     BETTER_F3N_CYCLE("betterF3nCycle", false),
+    CLIENT_INVALID_BE_FIX("clientInvalidBlockEntityFix"),
     CLIENT_TIME_OVERRIDE("clientTimeOverride", false),
     //TODO CREATIVE_FLY_NO_DRAG("creativeFlyNoDrag", false),
     CREATIVE_NO_CLIP("creativeNoClip", false),
