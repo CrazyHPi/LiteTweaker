@@ -110,4 +110,23 @@ public class RandomUtils {
 
         return value;
     }
+
+    public static int tickStepValue = 0;
+    public static final String TICK_STEP_STRING = "/tick step ";
+
+    public static void recordTickStep(String command) {
+        if (command.contains(TICK_STEP_STRING) && command.length() > TICK_STEP_STRING.length()) {
+            try {
+                tickStepValue = Integer.parseInt(command.substring(TICK_STEP_STRING.length()));
+            } catch (Exception e) {
+                tickStepValue = 0;
+            }
+        }
+    }
+
+    public static void replayTickStep() {
+        if (mc.player != null) {
+            mc.player.sendChatMessage("/tick step " + tickStepValue);
+        }
+    }
 }

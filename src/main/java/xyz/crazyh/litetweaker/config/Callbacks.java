@@ -18,6 +18,7 @@ public class Callbacks {
         Hotkeys.SWAP_BLOCK.createCallbackForAction(Actions.SWAP_BLOCK);
         Hotkeys.TOGGLE_ELYTRA_FLYING.createCallbackForAction(Actions.TOGGLE_ELYTRA_FLYING);
         Hotkeys.DROP_INVENTORY.createCallbackForAction(Actions.DROP_INVENTORY);
+        Hotkeys.TICK_STEP_N.createCallbackForAction(Actions.TICK_STEP_N);
 
         Hotkeys.DEBUG.setHotkeyCallback((action, key) -> {
 

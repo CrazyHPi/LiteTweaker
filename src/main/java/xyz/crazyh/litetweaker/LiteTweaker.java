@@ -57,7 +57,7 @@ public class LiteTweaker implements ClientModInitializer {
      * @param message the chat message about to be sent
      */
     public static void onChatMessage(String message) {
-        
+
     }
 
     /**
@@ -67,7 +67,7 @@ public class LiteTweaker implements ClientModInitializer {
      * @param command the command about to be sent
      */
     public static void onClientCommand(String command) {
-
+        RandomUtils.recordTickStep(command);
     }
 
 }

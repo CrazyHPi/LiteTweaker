@@ -16,6 +16,7 @@ public class Hotkeys {
     public static final HotkeyConfig SWAP_BLOCK = new HotkeyConfig("swapBlock", "", KeyBindSettings.INGAME_MODIFIER);
     public static final HotkeyConfig TOGGLE_ELYTRA_FLYING = new HotkeyConfig("stopElytraFlying", "", KeyBindSettings.INGAME_MODIFIER);
     public static final HotkeyConfig TOGGLE_MAIN_HAND = new HotkeyConfig("toggleMainHand", "", KeyBindSettings.INGAME_MODIFIER);
+    public static final HotkeyConfig TICK_STEP_N = new HotkeyConfig("tickStepN", "", KeyBindSettings.INGAME_MODIFIER);
 
     public static final HotkeyConfig DEBUG = new HotkeyConfig("debug", "", KeyBindSettings.INGAME_MODIFIER);
 
@@ -28,6 +29,8 @@ public class Hotkeys {
             SWAP_BLOCK,
             TOGGLE_ELYTRA_FLYING,
             TOGGLE_MAIN_HAND,
+            TICK_STEP_N,
+
             DEBUG
     );
 }

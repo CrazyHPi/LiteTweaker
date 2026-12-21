@@ -21,6 +21,7 @@ public class Actions {
     public static final NamedAction SWAP_BLOCK = register("swapBlock", RandomUtils::swapBlock);
     public static final NamedAction TOGGLE_ELYTRA_FLYING = register("stopElytraFlying", RandomUtils::toggleElytraFlying);
     public static final NamedAction DROP_INVENTORY = register("dropInventory", DropPlayerInventory::dropInventory);
+    public static final NamedAction TICK_STEP_N = register("tickStepN", RandomUtils::replayTickStep);
 
     public static void init() {
         for (TweaksToggle tweak : TweaksToggle.VALUES) {
