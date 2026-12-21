@@ -68,6 +68,7 @@
     "Disables.disableSounds.WorldClientMixin",
     "Disables.disableUnknownWarnings.NetHandlerPlayClientMixin",
     "Disables.disableUnknownWarnings.RealmsBridgeMixin",
+    "Events.EntityPlayerSPMixin",
     "Events.MinecraftMixin",
     "Events.NetHandlerPlayClientMixin",
     "Tweaks.alwaysRenderModels.BlockModelShapesMixin",

@@ -50,4 +50,24 @@ public class LiteTweaker implements ClientModInitializer {
         RawInput.getMouse();
     }
 
+    /**
+     * Called before the client sends a chat message to the server.
+     * This is invoked regardless of whether the message is actually sent successfully.
+     *
+     * @param message the chat message about to be sent
+     */
+    public static void onChatMessage(String message) {
+        
+    }
+
+    /**
+     * Called before the client sends a client-side command (chat message starting with a slash).
+     * This is invoked regardless of whether the command is actually sent successfully.
+     *
+     * @param command the command about to be sent
+     */
+    public static void onClientCommand(String command) {
+
+    }
+
 }
