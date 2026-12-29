@@ -21,7 +21,7 @@ public class Callbacks {
         Hotkeys.TICK_STEP_N.createCallbackForAction(Actions.TICK_STEP_N);
 
         Hotkeys.DEBUG.setHotkeyCallback((action, key) -> {
-
+            RandomUtils.debugKeyCallback(action, key);
             return ActionResult.SUCCESS;
         });
 

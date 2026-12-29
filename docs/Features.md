@@ -1,11 +1,14 @@
 # Feature List
 
-Press `End` to open LiteTweaker. You can bind a key to each toggle in [Tweaks](#tweak-options)
-and [Disables](#disable-options). The [Hotkeys](#hotkeys) tab lists actions you can trigger directly.
+Press `End` to open LiteTweaker, or open its settings from Mod Menu if installed. You can bind a key to each toggle
+in [Tweaks](#tweak-options) and [Disables](#disable-options). The [Hotkeys](#hotkeys) tab lists actions you can
+trigger directly.
 
 This guide groups settings with the features they control. Settings marked **Generic** are still on
 the [Generic](#generic-options) tab in game. All toggles start off except **Fast Server List** and **Disable Realm
 Button**.
+
+LiteTweaker also restores the classic Minecraft window icon on platforms where Minecraft sets it. This is always on.
 
 ## Generic Options
 
@@ -20,11 +23,15 @@ the one behind it.
 
 ### Auto Clear Ghost Block
 
-Periodically asks the server to refresh a 9 × 9 × 9 area centered on you. It uses the same method as **Clear Ghost
-Block (Left Click)** and may miss piston ghost blocks. Each pass sends 729 packets in one tick, which can cause some
-servers to disconnect you.
+Periodically asks the server to refresh blocks in a cube centered on you. It uses the same method as **Clear Ghost
+Block (Left Click)** and may miss piston ghost blocks.
 
 - **Auto Clear Ghost Block Interval** sets the time between passes in game ticks (default `100`, range `1–1,000`).
+- **Clear Ghost Block Range** sets how many blocks to check in each direction (default `6`, range `1–10`). It applies
+  to automatic clearing and both **Clear Ghost Block** hotkeys.
+
+At the default range, each automatic or left-click pass covers 13 × 13 × 13 blocks and sends 2,197 packets in one
+tick. Some servers may kick you for spamming. Lower the range to reduce the number of packets per pass.
 
 ### Auto Drop Container
 
@@ -109,12 +116,26 @@ Respawns you automatically when you die, skipping the death screen.
 
 F3 + N cycle logic from 1.15+
 
+### Client Invalid Block Entity Fix
+
+Client world will skip invalid block entity ticking, may fix some wired render issue(i.e. optifine flicking b36 in chunks outside of client render distance).
+
 ### Client Time Override
 
 Fixes the time of day you see in the game.
 
 - **Generic → Client Time** selects the time in ticks (default `6000`, range `0–24000`). Use `6000` for noon or `18000`
   for midnight.
+
+### Creative Extra Items
+
+Adds some extra items to the end of the tabs in Creative inventory.
+
+- The **Decoration Blocks** tab includes the dragon egg, grass path, farmland and both red and brown mushroom blocks.
+- The **Redstone** tab includes the slime block, all three command block types, barrier, structure void, structure block
+  and mob spawner.
+- The **Transportation** tab includes the minecart with command block and firework rockets with flight durations 1, 2 and 3.
+- The **Miscellaneous** tab includes the knowledge book.
 
 ### Creative No Clip
 
@@ -146,6 +167,13 @@ This can correct ghost blocks as you mine.
 
 Attempts to prevent fall damage when you fall more than two blocks. It does not apply while gliding with elytra, and
 servers may still apply damage.
+
+### Packet Delayer
+
+Turn this on to queue digging, vehicle input, block interactions, item use and hotbar changes. Turn it off to send
+the queued packets in order. Disconnecting discards the queue.
+
+In 1.12.2, dropping items, swapping hands and releasing an item also use digging packets, so these actions wait too.
 
 ### Perimeter Wall Helper
 
@@ -196,7 +224,7 @@ The count resets each tick.
 
 ### Step Up
 
-Walking assist, walk stright up a block.
+Walking assist, walk stright up a block. Disabled when sneaking.
 
 - **Generic → Step Up Height** (`stepUpHeight`) sets how high you can step in blocks (default `1.125`, range `0.1–10`).
 
@@ -279,6 +307,8 @@ Currently suppressing:
 
 - `Received passengers for unknown entity`
 - `Skipping Entity with id`
+- `Realms module missing`
+- `Failed to load Realms module`
 
 ### Disable Vignetting
 
@@ -301,9 +331,11 @@ independently of the automatic features.
 |---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Clear Ghost Block (Left Click)  | Runs one [ghost block refresh](#auto-clear-ghost-block) around you. It can miss piston ghost blocks.                                                                   |
 | Clear Ghost Block (Right Click) | Tries to empty your hands, right-clicks nearby blocks and restores your items. **Use with care.** A full inventory or server lag can cause accidental block placement. |
+| Debug                           | Shown in this tab only in development builds. Does nothing by default.                                                                                                  |
 | Drop Inventory                  | Drops matching stacks once using the [Item Drop List](#auto-drop-inventory). Close your inventory or container screen first.                                           |
 | Open Config Gui                 | Opens LiteTweaker's configuration screen (default `End`).                                                                                                              |
 | Refresh Inventory               | Asks the server to resend your inventory once.                                                                                                                         |
 | Stop Elytra Flying              | Toggles your local elytra gliding state. The server may override the change.                                                                                           |
 | Swap Block                      | In Creative mode, attacks the targeted block and uses your main-hand item in the same tick.                                                                            |
+| Tick Step N                     | Repeats your last `/tick step N` command. For example, after you send `/tick step 5`, each press sends `/tick step 5` again.                                           |
 | Toggle Main Hand                | Switches your main hand between left and right.                                                                                                                        |

@@ -19,6 +19,8 @@ import java.util.stream.Collectors;
 
 public enum TweaksToggle implements ConfigInfo {
     //sort these from A-Z (A B C D E F G H I J K L M N O P Q R S T U V W X Y Z)
+    //PLACEMENT_OFFSET("placementOffset", false),
+    //TODO CREATIVE_FLY_NO_DRAG("creativeFlyNoDrag", false),
     ALWAYS_RENDER_BARRIER_MODEL("alwaysRenderBarrierModel", false),
     ALWAYS_RENDER_BARRIER_PARTICLES("alwaysRenderBarrierParticles", false),
     ALWAYS_RENDER_STRUCTURE_VOID_MODEL("alwaysRenderStructureVoidModel", false),
@@ -28,7 +30,7 @@ public enum TweaksToggle implements ConfigInfo {
     BETTER_F3N_CYCLE("betterF3nCycle", false),
     CLIENT_INVALID_BE_FIX("clientInvalidBlockEntityFix"),
     CLIENT_TIME_OVERRIDE("clientTimeOverride", false),
-    //TODO CREATIVE_FLY_NO_DRAG("creativeFlyNoDrag", false),
+    CREATIVE_EXTRA_ITEM("creativeExtraItem"),
     CREATIVE_NO_CLIP("creativeNoClip", false),
     FAKE_NIGHT_VISION("fakeNightVision", false),
     FAST_SERVER_LIST("fastServerList", true),
@@ -40,15 +42,13 @@ public enum TweaksToggle implements ConfigInfo {
     PERIMETER_WALL_HELPER("perimeterWallHelper", false),
     PICK_MORE_BLOCKS("pickMoreBlocks", false),
     PLACE_IGNORE_ENTITY("placeIgnoreEntity", false),
-    //PLACEMENT_OFFSET("placementOffset", false),
     PREVENT_DIG_BLOCKS_BELOW("preventDigBlocksBelow", false),
     QUICK_BLOCK_SWAP("quickBlockSwap", false),
-    RAW_INPUT("rawInput", false),
-    CREATIVE_EXTRA_ITEM("creativeExtraItem"),
-    REDUCED_BOSS_BAR("reducedBossBar", false),
     RAISE_CHAT_HISTORY_LIMIT("raiseChatHistoryLimit", false),
     RAISE_SOUND_CHANNEL("raiseSoundChannel", false),
+    RAW_INPUT("rawInput", false),
     REDUCE_SOUND_VOLUME("reduceSoundVolume"),
+    REDUCED_BOSS_BAR("reducedBossBar", false),
     STEP_UP("stepUp", false),
     TAB_PING_DISPLAY("tabPingDisplay", false),
     ;

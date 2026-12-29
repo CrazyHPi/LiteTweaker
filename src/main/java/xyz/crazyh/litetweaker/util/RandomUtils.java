@@ -1,6 +1,8 @@
 package xyz.crazyh.litetweaker.util;
 
 import com.google.gson.JsonElement;
+import malilib.input.KeyAction;
+import malilib.input.KeyBind;
 import malilib.util.data.json.JsonUtils;
 import net.minecraft.block.BlockAir;
 import net.minecraft.client.Minecraft;
@@ -128,5 +130,9 @@ public class RandomUtils {
         if (mc.player != null) {
             mc.player.sendChatMessage("/tick step " + tickStepValue);
         }
+    }
+
+    public static void debugKeyCallback(KeyAction action, KeyBind keyBind) {
+
     }
 }

@@ -1,13 +1,13 @@
 # LiteTweaker
 
-This is a client-side tweak mod that adds some useful features<sup>*1</sup> to 1.12.2 client.
+This is a 1.12.2 client-side tweak/utility mod that adds some useful features<sup>*1</sup> for technical Minecraft.
 
-Press `END` to open congif menu, or open it on liteloader side bar, or drag down menu on the top right of any mod using new malilib(masa <3).
+Press `END` to open config menu, or open it in modmenu, or drag down menu on the top right of any mod using new malilib(masa <3).
 
 **This mod requires [malilib](https://github.com/maruohon/malilib) 0.60.2** <sup>*2</sup> and loads on [Ornithe](https://ornithemc.net/).
 
 
-~~[Feature List](https://github.com/CrazyHPi/LiteTweaker/blob/master/docs/Features.md).~~
+[Feature List](https://github.com/CrazyHPi/LiteTweaker/blob/master/docs/Features.md)
 
 Dev build: [check here](https://github.com/CrazyHPi/LiteTweaker/actions), these builds are made with bugs and love.
 
