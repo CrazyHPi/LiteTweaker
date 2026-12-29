@@ -6,9 +6,9 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 
 @Mixin(Minecraft.class)
 public interface MinecraftAccessor {
-    @Invoker
+    @Invoker("clickMouse")
     void invokeClickMouse();
 
-    @Invoker
+    @Invoker("rightClickMouse")
     void invokeRightClickMouse();
 }

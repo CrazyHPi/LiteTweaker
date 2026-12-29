@@ -182,7 +182,7 @@ litetweaker.hotkey.comment.refreshinventory=Press to manually refresh your inven
 litetweaker.hotkey.comment.stopelytraflying=Press to toggle elytra flying.
 litetweaker.hotkey.comment.tickstepn=Repeats /tick step N using the last count you entered (initially 0).\nRequires access to the /tick step command.
 litetweaker.hotkey.comment.togglemainhand=Press to switch your main hand
-litetweaker.hotkey.comment.swapblock=Press to attack and use in same gt, mainly use to swap block, only works in creative.
+litetweaker.hotkey.comment.swapblock=In Creative mode, swaps the targeted block. When aiming at air, places a block from your main hand two blocks along your line of sight.
 
 litetweaker.action.name.openconfigscreen=Open Config Gui
 litetweaker.action.comment.openconfigscreen=Opens the LiteTweaker configuration screen.
@@ -191,7 +191,7 @@ litetweaker.action.comment.clearghostblockrightclick=Right-clicks nearby blocks 
 litetweaker.action.comment.dropinventory=Drops matching stacks from your inventory according to the Item Drop List.
 litetweaker.action.comment.refreshinventory=Asks the server to resend your inventory.
 litetweaker.action.comment.stopelytraflying=Toggles your local elytra gliding state.
-litetweaker.action.comment.swapblock=Attacks the targeted block and uses your main-hand item in the same tick in Creative mode.
+litetweaker.action.comment.swapblock=In Creative mode, swaps the targeted block. When aiming at air, places a block from your main hand two blocks along your line of sight.
 litetweaker.action.comment.tickstepn=Repeats /tick step N using the last count you entered (initially 0).
 litetweaker.action.comment.togglemainhand=Switches your main hand between left and right.
 

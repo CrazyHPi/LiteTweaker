@@ -1,26 +1,21 @@
 package xyz.crazyh.litetweaker.mixins.Disables.disableVignette;
 
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import net.minecraft.client.gui.GuiIngame;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.ModifyVariable;
 import xyz.crazyh.litetweaker.config.DisableToggle;
 
 @Mixin(GuiIngame.class)
 public abstract class GuiIngameMixin {
-    @ModifyVariable(
-            method = "renderVignette",
+    @ModifyExpressionValue(
+            method = "renderGameOverlay",
             at = @At(
-                    value = "STORE",
-                    ordinal = 0
-            ),
-            argsOnly = true
+                    value = "INVOKE",
+                    target = "Lnet/minecraft/client/Minecraft;isFancyGraphicsEnabled()Z"
+            )
     )
-    private float test(float value) {
-        if (DisableToggle.DISABLE_VIGNETTING.getBooleanValue()) {
-            return -14;
-        } else {
-            return 1.0F - value;
-        }
+    private boolean disableVignette(boolean original) {
+        return original && !DisableToggle.DISABLE_VIGNETTING.getBooleanValue();
     }
 }

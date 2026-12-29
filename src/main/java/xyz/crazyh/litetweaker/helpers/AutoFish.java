@@ -31,13 +31,16 @@ public class AutoFish {
     private static int tickCounter;
 
     public static void autoReUseFishingRod(Minecraft minecraft, boolean inGame, boolean clock) {
-        EntityPlayerSP playerSP = minecraft.player;
+        if (!TweaksToggle.AUTO_FISH.getBooleanValue()) {
+            return;
+        }
 
+        EntityPlayerSP playerSP = minecraft.player;
         if (playerSP == null) {
             return;
         }
 
-        if (!TweaksToggle.AUTO_FISH.getBooleanValue() && !(playerSP.getHeldItemMainhand().getItem() instanceof ItemFishingRod)) {
+        if (!(playerSP.getHeldItemMainhand().getItem() instanceof ItemFishingRod)) {
             return;
         }
 

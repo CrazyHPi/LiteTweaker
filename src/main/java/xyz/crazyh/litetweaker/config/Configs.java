@@ -86,6 +86,7 @@ public class Configs {
                 ADDITIONAL_BLOCK_BREAKING_COOLDOWN,
                 AUTO_CLEAR_GHOST_BLOCK,
                 AUTO_DROP_CONTAINER,
+                AUTO_DROP_INVENTORY,
                 AUTO_FILL_CONTAINER,
                 AUTO_REFRESH_INVENTORY
         );

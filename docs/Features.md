@@ -336,6 +336,6 @@ independently of the automatic features.
 | Open Config Gui                 | Opens LiteTweaker's configuration screen (default `End`).                                                                                                              |
 | Refresh Inventory               | Asks the server to resend your inventory once.                                                                                                                         |
 | Stop Elytra Flying              | Toggles your local elytra gliding state. The server may override the change.                                                                                           |
-| Swap Block                      | In Creative mode, attacks the targeted block and uses your main-hand item in the same tick.                                                                            |
+| Swap Block                      | In Creative mode, swaps the targeted block. When aiming at air, places a block from your main hand two blocks along your line of sight.                                |
 | Tick Step N                     | Repeats your last `/tick step N` command. For example, after you send `/tick step 5`, each press sends `/tick step 5` again.                                           |
 | Toggle Main Hand                | Switches your main hand between left and right.                                                                                                                        |
