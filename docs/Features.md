@@ -200,8 +200,9 @@ in [Hotkeys](#hotkeys).
 
 ### Raw Input
 
-Reads mouse movement directly for camera control. The difference is most noticeable with mice that poll at 1,000 Hz or
-faster.
+On Windows, camera movement uses the mouse reports received since the previous frame. You can switch between
+250 and 8,000 Hz without changing any settings in LiteTweaker. The game uses normal mouse input while Raw Input
+starts or if it is unavailable. If you plug in a new mouse after Raw Input starts, restart the game to detect it.
 
 ### Reduced Boss Bar
 

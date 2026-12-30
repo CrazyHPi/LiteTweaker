@@ -5,6 +5,7 @@ import net.minecraft.client.Minecraft;
 import net.ornithemc.osl.entrypoints.api.client.ClientModInitializer;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
+import org.lwjgl.opengl.Display;
 import xyz.crazyh.litetweaker.config.InitHandler;
 import xyz.crazyh.litetweaker.helpers.*;
 import xyz.crazyh.litetweaker.util.*;
@@ -27,7 +28,6 @@ public class LiteTweaker implements ClientModInitializer {
     @Override
     public void initClient() {
         Registry.INITIALIZATION_DISPATCHER.registerInitializationHandler(new InitHandler());
-        RawInput.init();
     }
 
     /**
@@ -38,6 +38,10 @@ public class LiteTweaker implements ClientModInitializer {
      * @param clock        True if this is a new tick, otherwise false if it's a regular frame
      */
     public static void onTick(Minecraft minecraft, boolean inGame, boolean clock) {
+        // Alt-tabbing with pauseOnLostFocus disabled can leave the cursor grabbed.
+        if (!inGame || !minecraft.inGameHasFocus || !Display.isActive()) {
+            RawInput.reset();
+        }
         AntiGhostBlock.autoClearGhostBlock(inGame, clock);
         RefreshInventory.autoRefreshInv(inGame, clock);
         AutoFish.autoReUseFishingRod(minecraft, inGame, clock);
@@ -47,7 +51,7 @@ public class LiteTweaker implements ClientModInitializer {
     }
 
     public static void onJoinGame() {
-        RawInput.getMouse();
+        RawInput.reset();
     }
 
     /**
